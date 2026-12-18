@@ -14,7 +14,7 @@
 ## Development
 
 - The build uses Maven; always use the checked-in `./mvnw` wrapper.
-- Docker Compose supplies local development services and is invoked when the application starts.
+- Docker Compose supplies local development services; start it manually with `docker compose up -d` before running the app.
 
 Run from the repository root:
 

@@ -4,7 +4,7 @@ spring:
   datasource:
     url: ${JDBC_DATABASE_URL:jdbc:postgresql://localhost:5432/devpilot}
     username: ${JDBC_DATABASE_USERNAME:postgres}
-    password: ${JDBC_DATABASE_PASSWORD:<<YOUR_PASSWORD>>}
+    password: ${JDBC_DATABASE_PASSWORD:postgres}
     hikari:
       connection-timeout: 30000
       maximum-pool-size: 10
@@ -19,9 +19,6 @@ spring:
             non_contextual_creation: true
         id:
           new_generator_mappings: true
-  docker:
-    compose:
-      lifecycle-management: start-only
 error:
   handling:
     http-status-in-json-response: true
